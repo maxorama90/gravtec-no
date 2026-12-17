@@ -41,16 +41,16 @@ a{color:inherit}
 .btn-ghost:hover{background:var(--soft);border-color:var(--brand);color:var(--brand-dark)}
 
 /* ---------- hero ---------- */
-.hero{padding:44px 0 60px}
-.hero-logo{width:min(100%,440px);height:auto;margin:0 0 40px}
+.hero{padding:36px 0 44px}
+.hero-logo{width:min(100%,440px);height:auto;margin:0 0 32px}
 .eyebrow{margin:0 0 12px;font-size:.95rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brand-dark)}
 h1{font-size:clamp(1.8rem,8.1vw,3.75rem);line-height:1.1;letter-spacing:-.025em;margin:0;color:var(--ink);font-weight:600}
-.hero-grid{display:grid;gap:32px;margin-top:20px}
+.hero-grid{display:grid;gap:28px;margin-top:18px}
 .hero-text{max-width:640px}
-.lead{font-size:1.15rem;line-height:1.6;color:var(--muted);margin:0 0 30px;max-width:34em}
+.lead{font-size:1.15rem;line-height:1.6;color:var(--muted);margin:0 0 26px;max-width:34em}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .cta .btn{min-width:200px}
-.hero-note{margin:18px 0 0;font-size:.9rem;color:var(--muted)}
+.hero-note{margin:16px 0 0;font-size:.9rem;color:var(--muted)}
 
 .hero-card{display:none}
 .hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
@@ -60,15 +60,15 @@ h1{font-size:clamp(1.8rem,8.1vw,3.75rem);line-height:1.1;letter-spacing:-.025em;
 .hero-card li a:hover{color:var(--ink)}
 
 /* ---------- seksjoner ---------- */
-.section{padding:64px 0;border-top:1px solid var(--line)}
+.section{padding:44px 0;border-top:1px solid var(--line)}
 h2{font-size:clamp(1.55rem,4vw,2rem);letter-spacing:-.02em;line-height:1.2;margin:0 0 10px;font-weight:600}
 h3{margin:0 0 6px;font-size:1.08rem;font-weight:600;letter-spacing:-.005em}
-.section-intro{color:var(--muted);margin:0 0 36px;max-width:38em}
-.fine{font-size:.9rem;color:var(--muted);margin:20px 0 0}
+.section-intro{color:var(--muted);margin:0 0 28px;max-width:38em}
+.fine{font-size:.9rem;color:var(--muted);margin:18px 0 0}
 
 /* maskinen: rolig rutenett med tynne skillelinjer */
 .specs{list-style:none;margin:0;padding:0;display:grid;gap:0 40px}
-.specs li{border-top:1px solid var(--line);padding:20px 0 22px}
+.specs li{border-top:1px solid var(--line);padding:16px 0 18px}
 .specs strong{display:block;font-size:1.05rem;font-weight:600;color:var(--ink);margin-bottom:4px}
 .specs span{display:block;color:var(--muted);font-size:.97rem;max-width:30em}
 
@@ -78,21 +78,21 @@ h3{margin:0 0 6px;font-size:1.08rem;font-weight:600;letter-spacing:-.005em}
 .tags li::before{content:"";position:absolute;left:0;top:.68em;width:7px;height:7px;border-radius:50%;background:var(--brand);opacity:.75}
 
 /* slik fungerer det */
-.steps{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:28px;counter-reset:step}
-.steps li{border-top:1px solid var(--line);padding-top:18px}
+.steps{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:24px;counter-reset:step}
+.steps li{border-top:1px solid var(--line);padding-top:16px}
 .steps li::before{counter-increment:step;content:"0" counter(step);display:block;font-size:.85rem;font-weight:500;letter-spacing:.12em;color:var(--brand);margin-bottom:10px}
 .steps .num{display:none}
 .steps p{margin:0;color:var(--muted);max-width:28em}
-.mid-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.mid-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 
 /* ledighet */
 .cal{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
 .cal iframe{display:block;width:100%;height:480px;border:0}
 
 /* ---------- kontakt ---------- */
-.contact-grid{display:grid;gap:40px}
+.contact-grid{display:grid;gap:32px}
 .contact-list{list-style:none;margin:0;padding:0;display:grid;gap:0}
-.contact-list li{display:flex;flex-direction:column;padding:14px 0;border-top:1px solid var(--line)}
+.contact-list li{display:flex;flex-direction:column;padding:12px 0;border-top:1px solid var(--line)}
 .contact-list li:last-child{border-bottom:1px solid var(--line)}
 .contact-list span{font-size:.76rem;text-transform:uppercase;letter-spacing:.14em;font-weight:500;color:var(--muted)}
 .contact-list a{font-size:1.25rem;font-weight:500;color:var(--brand-dark);text-decoration:none}
@@ -110,7 +110,7 @@ input:focus{outline:3px solid rgba(31,157,138,.3);outline-offset:0;border-color:
 .form .btn{width:100%;margin-top:6px}
 
 /* ---------- bunn ---------- */
-.site-footer{background:var(--brand);color:#fff;padding:44px 0;font-size:.93rem;line-height:1.6}
+.site-footer{background:var(--brand);color:#fff;padding:40px 0;font-size:.93rem;line-height:1.6}
 .foot{display:grid;gap:22px}
 .foot img{height:28px;width:auto;opacity:.95}
 .foot p{margin:0;color:rgba(255,255,255,.86)}
@@ -118,7 +118,7 @@ input:focus{outline:3px solid rgba(31,157,138,.3);outline-offset:0;border-color:
 .foot a:hover{text-decoration:underline;text-underline-offset:4px}
 
 /* ---------- takk-side ---------- */
-.thanks{padding:80px 0 104px}
+.thanks{padding:64px 0 80px}
 .thanks .wrap{max-width:760px}
 .thanks h1{font-size:clamp(2rem,6vw,3rem)}
 .thanks .lead{margin-top:20px}
@@ -150,8 +150,8 @@ input:focus{outline:3px solid rgba(31,157,138,.3);outline-offset:0;border-color:
   .bar-phone{display:none}
   .bar{height:68px}
   .brand img{height:30px}
-  .hero{padding:32px 0 52px}
-  .hero-logo{width:min(100%,300px);margin-bottom:30px}
+  .hero{padding:28px 0 40px}
+  .hero-logo{width:min(100%,300px);margin-bottom:24px}
   .eyebrow{letter-spacing:.1em}
   .lead{font-size:1.08rem}
   .tags{grid-template-columns:1fr}
@@ -169,14 +169,19 @@ input:focus{outline:3px solid rgba(31,157,138,.3);outline-offset:0;border-color:
   .tags{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media (min-width:960px){
-  .section{padding:96px 0}
-  .hero{padding:72px 0 96px}
-  .hero-logo{width:min(100%,520px);margin-bottom:52px}
+  .section{padding:60px 0}
+  .hero{padding:44px 0 64px}
+  .hero-logo{width:min(100%,520px);margin-bottom:36px}
   .specs{grid-template-columns:repeat(3,1fr);gap:0 48px}
   .contact-grid{grid-template-columns:.8fr 1.2fr;gap:80px}
   .cal iframe{height:560px}
-  .hero-grid{grid-template-columns:1.3fr .7fr;gap:72px;align-items:start;margin-top:24px}
-  .hero-card{display:block;border-left:1px solid var(--line);padding:2px 0 2px 36px}
-  .lead{margin-bottom:32px}
+  .hero-grid{grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;margin-top:22px}
+  .hero-card{display:block;border-left:1px solid var(--line);padding:2px 0 2px 40px}
+  .lead{margin-bottom:28px}
 }
+@media (max-width:359px){
+  .callbar{gap:8px;padding-left:10px;padding-right:10px}
+  .callbar .btn{min-width:0;padding:12px 6px;font-size:.9rem}
+}
+
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.callbar{transition:none}}
